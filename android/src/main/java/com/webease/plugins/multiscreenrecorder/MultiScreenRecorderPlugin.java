@@ -19,4 +19,35 @@ public class MultiScreenRecorderPlugin extends Plugin {
         ret.put("value", implementation.echo(value));
         call.resolve(ret);
     }
+
+    @PluginMethod
+    public void startRecording(PluginCall call) {
+        implementation.startRecording();
+        call.resolve();
+    }
+
+    @PluginMethod
+    public void stopRecording(PluginCall call) {
+        implementation.stopRecording();
+        JSObject ret = new JSObject();
+        ret.put("filePath", "");
+        ret.put("duration", 0);
+        ret.put("size", 0);
+        call.resolve(ret);
+    }
+
+    @PluginMethod
+    public void onResult(PluginCall call) {
+        implementation.onResult();
+        call.resolve();
+    }
+
+    @PluginMethod
+    public void getStatus(PluginCall call) {
+        String status = implementation.getStatus();
+        JSObject ret = new JSObject();
+        ret.put("isRecording", false);
+        ret.put("duration", 0);
+        call.resolve(ret);
+    }
 }

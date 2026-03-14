@@ -27,6 +27,11 @@ npx cap sync
 <docgen-index>
 
 * [`echo(...)`](#echo)
+* [`startRecording(...)`](#startrecording)
+* [`stopRecording()`](#stoprecording)
+* [`onResult(...)`](#onresult)
+* [`getStatus()`](#getstatus)
+* [Interfaces](#interfaces)
 
 </docgen-index>
 
@@ -46,5 +51,81 @@ echo(options: { value: string; }) => Promise<{ value: string; }>
 **Returns:** <code>Promise&lt;{ value: string; }&gt;</code>
 
 --------------------
+
+
+### startRecording(...)
+
+```typescript
+startRecording(options?: RecordingOptions | undefined) => Promise<void>
+```
+
+| Param         | Type                                                          |
+| ------------- | ------------------------------------------------------------- |
+| **`options`** | <code><a href="#recordingoptions">RecordingOptions</a></code> |
+
+--------------------
+
+
+### stopRecording()
+
+```typescript
+stopRecording() => Promise<RecordingResult>
+```
+
+**Returns:** <code>Promise&lt;<a href="#recordingresult">RecordingResult</a>&gt;</code>
+
+--------------------
+
+
+### onResult(...)
+
+```typescript
+onResult(callback: (result: RecordingResult) => void) => Promise<void>
+```
+
+| Param          | Type                                                                             |
+| -------------- | -------------------------------------------------------------------------------- |
+| **`callback`** | <code>(result: <a href="#recordingresult">RecordingResult</a>) =&gt; void</code> |
+
+--------------------
+
+
+### getStatus()
+
+```typescript
+getStatus() => Promise<RecordingStatus>
+```
+
+**Returns:** <code>Promise&lt;<a href="#recordingstatus">RecordingStatus</a>&gt;</code>
+
+--------------------
+
+
+### Interfaces
+
+
+#### RecordingOptions
+
+| Prop              | Type                                     |
+| ----------------- | ---------------------------------------- |
+| **`quality`**     | <code>'low' \| 'medium' \| 'high'</code> |
+| **`audiEnabled`** | <code>boolean</code>                     |
+
+
+#### RecordingResult
+
+| Prop           | Type                |
+| -------------- | ------------------- |
+| **`filePath`** | <code>string</code> |
+| **`duration`** | <code>number</code> |
+| **`size`**     | <code>number</code> |
+
+
+#### RecordingStatus
+
+| Prop              | Type                 |
+| ----------------- | -------------------- |
+| **`isRecording`** | <code>boolean</code> |
+| **`duration`**    | <code>number</code>  |
 
 </docgen-api>
