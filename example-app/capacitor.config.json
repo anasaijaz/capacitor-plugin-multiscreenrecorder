@@ -1,5 +1,5 @@
 {
-  "appId": "com.example.plugin",
+  "appId": "com.example.multiscreenrecorder",
   "appName": "example-app",
   "webDir": "dist",
   "plugins": {
