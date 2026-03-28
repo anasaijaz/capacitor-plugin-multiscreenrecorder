@@ -106,10 +106,11 @@ setOutputPath(options: { path: string; }) => Promise<void>
 
 #### RecordingOptions
 
-| Prop              | Type                                     |
-| ----------------- | ---------------------------------------- |
-| **`quality`**     | <code>'low' \| 'medium' \| 'high'</code> |
-| **`audiEnabled`** | <code>boolean</code>                     |
+| Prop               | Type                                     |
+| ------------------ | ---------------------------------------- |
+| **`path`**         | <code>string</code>                      |
+| **`quality`**      | <code>'low' \| 'medium' \| 'high'</code> |
+| **`audioEnabled`** | <code>boolean</code>                     |
 
 
 #### RecordingResult
