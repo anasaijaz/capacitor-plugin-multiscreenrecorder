@@ -16,11 +16,11 @@ export class MultiScreenRecorderWeb extends WebPlugin implements MultiScreenReco
     throw new Error('Method not implemented.');
   }
 
-  async onResult(_callback: (result: RecordingResult) => void): Promise<void> {
+  async getStatus(): Promise<RecordingStatus> {
     throw new Error('Method not implemented.');
   }
 
-  async getStatus(): Promise<RecordingStatus> {
+  async setOutputPath(_options: { path: string }): Promise<void> {
     throw new Error('Method not implemented.');
   }
 }

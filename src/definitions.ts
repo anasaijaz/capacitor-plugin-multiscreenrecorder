@@ -2,13 +2,14 @@ export interface MultiScreenRecorderPlugin {
   echo(options: { value: string }): Promise<{ value: string }>;
   startRecording(options?: RecordingOptions): Promise<void>;
   stopRecording(): Promise<RecordingResult>;
-  onResult(callback: (result: RecordingResult) => void): Promise<void>;
   getStatus(): Promise<RecordingStatus>;
+  setOutputPath(options: { path: string }): Promise<void>;
 }
 
 export interface RecordingOptions {
+  path?: string;
   quality?: 'low' | 'medium' | 'high';
-  audiEnabled?: boolean;
+  audioEnabled?: boolean;
 }
 
 export interface RecordingResult {

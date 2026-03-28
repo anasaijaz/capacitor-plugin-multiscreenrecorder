@@ -29,8 +29,8 @@ npx cap sync
 * [`echo(...)`](#echo)
 * [`startRecording(...)`](#startrecording)
 * [`stopRecording()`](#stoprecording)
-* [`onResult(...)`](#onresult)
 * [`getStatus()`](#getstatus)
+* [`setOutputPath(...)`](#setoutputpath)
 * [Interfaces](#interfaces)
 
 </docgen-index>
@@ -77,19 +77,6 @@ stopRecording() => Promise<RecordingResult>
 --------------------
 
 
-### onResult(...)
-
-```typescript
-onResult(callback: (result: RecordingResult) => void) => Promise<void>
-```
-
-| Param          | Type                                                                             |
-| -------------- | -------------------------------------------------------------------------------- |
-| **`callback`** | <code>(result: <a href="#recordingresult">RecordingResult</a>) =&gt; void</code> |
-
---------------------
-
-
 ### getStatus()
 
 ```typescript
@@ -97,6 +84,19 @@ getStatus() => Promise<RecordingStatus>
 ```
 
 **Returns:** <code>Promise&lt;<a href="#recordingstatus">RecordingStatus</a>&gt;</code>
+
+--------------------
+
+
+### setOutputPath(...)
+
+```typescript
+setOutputPath(options: { path: string; }) => Promise<void>
+```
+
+| Param         | Type                           |
+| ------------- | ------------------------------ |
+| **`options`** | <code>{ path: string; }</code> |
 
 --------------------
 
